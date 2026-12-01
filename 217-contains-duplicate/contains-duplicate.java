@@ -5,9 +5,7 @@ class Solution {
             if(meow.contains(nums[i])){
                 return true;
             }
-            else{
             meow.add(nums[i]);
-            }
         }
         return false;
     }
